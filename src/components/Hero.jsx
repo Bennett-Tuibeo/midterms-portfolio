@@ -7,7 +7,6 @@ export default function Hero() {
 
   return (
     <section id="home" className="flex min-h-[80vh] items-center">
-      {/* Mobile: one column (text, then photo). Desktop (md+): text left, photo right. */}
       <div className="mx-auto grid w-full max-w-5xl items-center gap-10 px-5 py-20 md:grid-cols-[1fr_auto] md:gap-16">
         <div className="text-center md:text-left">
           <p className="uppercase tracking-[0.3em] text-mist">{profile.role}</p>

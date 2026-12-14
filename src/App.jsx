@@ -15,8 +15,6 @@ import MusicButton from './components/MusicButton'
 import ScrollToTop from './components/ScrollToTop'
 
 export default function App() {
-  // The theme and music live in App, which never unmounts, so changing pages
-  // does not reset the theme or stop the music.
   const { theme, toggleTheme } = useTheme()
   const music = useBackgroundMusic()
 
@@ -26,7 +24,6 @@ export default function App() {
       <Background />
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
       <main>
-        {/* Routes shows ONE page at a time: the Route whose path matches the URL. */}
         <Routes>
           <Route path="/" element={<Hero />} />
           <Route path="/about" element={<About />} />
