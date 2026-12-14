@@ -1,0 +1,1 @@
+This is for accomplishment of the midterms for WEBPROG in APC during 2T-2Y. The website is a simple portfolio that showcases my skills and projects within the term. I hope you find this website engagig and entertaining, Thank you for visiting!
